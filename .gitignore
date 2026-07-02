@@ -1,0 +1,8 @@
+/bin/
+/server
+/test-grpc
+.env
+*.exe
+*.test
+*.out
+.DS_Store
